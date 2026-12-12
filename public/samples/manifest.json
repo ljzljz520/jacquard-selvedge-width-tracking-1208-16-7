@@ -1,0 +1,69 @@
+{
+  "generatedAt": "2026-12-12T11:48:33.286Z",
+  "fixtures": [
+    {
+      "file": "asym-narrow.weft",
+      "name": "无题·废边不等收幅样带",
+      "notes": "左48/右30 起织，纬96处收幅为针床360、左36/右52；含旧版落单纬段。",
+      "bytes": 110919,
+      "records": {
+        "header": 1,
+        "meta": 1,
+        "revision": 2,
+        "weft": 180,
+        "measurement": 3,
+        "end": 1
+      },
+      "revisionCount": 2
+    },
+    {
+      "file": "hand-sample-a.weft",
+      "name": "手量样A·等高废边",
+      "notes": "整带同宽，手量三处。",
+      "bytes": 61143,
+      "records": {
+        "header": 1,
+        "meta": 1,
+        "revision": 1,
+        "weft": 120,
+        "measurement": 1,
+        "hand": 1,
+        "end": 1
+      },
+      "revisionCount": 1
+    },
+    {
+      "file": "hand-sample-b.weft",
+      "name": "手量样B·收幅",
+      "notes": "两段等宽后收幅，手量按收幅后净幅与全长。",
+      "bytes": 43361,
+      "records": {
+        "header": 1,
+        "meta": 1,
+        "revision": 2,
+        "weft": 96,
+        "measurement": 2,
+        "hand": 1,
+        "end": 1
+      },
+      "revisionCount": 2
+    },
+    {
+      "file": "legacy-gap.weft",
+      "name": "旧样·收幅缺报一段",
+      "notes": "旧报告缺报16纬（纬120–135）；现存段按各自有效净幅裁，缺段不计可领长度。",
+      "bytes": 103933,
+      "records": {
+        "header": 1,
+        "meta": 1,
+        "revision": 2,
+        "weft": 164,
+        "measurement": 3,
+        "gap": 1,
+        "hand": 1,
+        "end": 1
+      },
+      "revisionCount": 2
+    }
+  ]
+}
